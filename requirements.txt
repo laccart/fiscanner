@@ -1,0 +1,8 @@
+requests>=2.28
+urllib3>=1.26
+
+# faster, more accurate form parsing (a regex fallback exists)
+beautifulsoup4>=4.11
+
+# optional, for the out-of-band phase:
+#   go install github.com/projectdiscovery/interactsh/cmd/interactsh-client@latest
