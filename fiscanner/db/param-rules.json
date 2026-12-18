@@ -1,0 +1,641 @@
+{
+ "Open": [
+  "open_redirect"
+ ],
+ "access": [
+  "ssrf"
+ ],
+ "action": [
+  "lfi"
+ ],
+ "activity": [
+  "ssti"
+ ],
+ "adm": [
+  "ssrf"
+ ],
+ "admin": [
+  "ssrf"
+ ],
+ "alter": [
+  "ssrf"
+ ],
+ "api": [
+  "xss"
+ ],
+ "api_key": [
+  "xss"
+ ],
+ "arg": [
+  "rce"
+ ],
+ "begindate": [
+  "xss"
+ ],
+ "board": [
+  "lfi"
+ ],
+ "callback": [
+  "open_redirect",
+  "xss",
+  "ssrf"
+ ],
+ "cat": [
+  "lfi"
+ ],
+ "categoryid": [
+  "xss"
+ ],
+ "cfg": [
+  "ssrf"
+ ],
+ "checkout": [
+  "open_redirect"
+ ],
+ "checkout_url": [
+  "open_redirect"
+ ],
+ "cli": [
+  "rce"
+ ],
+ "clone": [
+  "ssrf"
+ ],
+ "cmd": [
+  "rce"
+ ],
+ "code": [
+  "rce"
+ ],
+ "column": [
+  "sqli"
+ ],
+ "command": [
+  "rce"
+ ],
+ "conf": [
+  "lfi"
+ ],
+ "content": [
+  "lfi",
+  "ssti"
+ ],
+ "continue": [
+  "open_redirect",
+  "ssrf"
+ ],
+ "create": [
+  "ssrf"
+ ],
+ "csrf_token": [
+  "xss"
+ ],
+ "daemon": [
+  "rce"
+ ],
+ "data": [
+  "open_redirect",
+  "ssrf"
+ ],
+ "date": [
+  "lfi"
+ ],
+ "dbg": [
+  "ssrf"
+ ],
+ "debug": [
+  "ssrf"
+ ],
+ "delete": [
+  "sqli",
+  "ssrf"
+ ],
+ "dest": [
+  "open_redirect",
+  "ssrf"
+ ],
+ "destination": [
+  "open_redirect"
+ ],
+ "detail": [
+  "lfi"
+ ],
+ "dir": [
+  "lfi",
+  "rce",
+  "open_redirect",
+  "ssrf"
+ ],
+ "disable": [
+  "ssrf"
+ ],
+ "do": [
+  "rce"
+ ],
+ "doc": [
+  "lfi",
+  "ssrf"
+ ],
+ "document": [
+  "lfi",
+  "ssrf"
+ ],
+ "domain": [
+  "open_redirect",
+  "ssrf"
+ ],
+ "download": [
+  "lfi",
+  "rce"
+ ],
+ "edit": [
+  "ssrf"
+ ],
+ "email": [
+  "xss",
+  "xss"
+ ],
+ "emailto": [
+  "xss"
+ ],
+ "enable": [
+  "ssrf"
+ ],
+ "enddate": [
+  "xss"
+ ],
+ "exe": [
+  "rce"
+ ],
+ "exec": [
+  "rce",
+  "ssrf"
+ ],
+ "execute": [
+  "rce",
+  "ssrf"
+ ],
+ "feature": [
+  "rce"
+ ],
+ "feed": [
+  "open_redirect",
+  "ssrf"
+ ],
+ "fetch": [
+  "sqli"
+ ],
+ "field": [
+  "sqli"
+ ],
+ "file": [
+  "lfi",
+  "open_redirect",
+  "ssrf"
+ ],
+ "file_name": [
+  "open_redirect"
+ ],
+ "file_url": [
+  "open_redirect"
+ ],
+ "filename": [
+  "ssrf"
+ ],
+ "filter": [
+  "sqli"
+ ],
+ "folder": [
+  "lfi",
+  "open_redirect",
+  "ssrf"
+ ],
+ "folder_url": [
+  "open_redirect"
+ ],
+ "forward": [
+  "open_redirect"
+ ],
+ "from": [
+  "sqli"
+ ],
+ "from_url": [
+  "open_redirect"
+ ],
+ "func": [
+  "rce"
+ ],
+ "function": [
+  "rce"
+ ],
+ "go": [
+  "open_redirect"
+ ],
+ "goto": [
+  "open_redirect"
+ ],
+ "grant": [
+  "ssrf"
+ ],
+ "host": [
+  "open_redirect",
+  "ssrf"
+ ],
+ "html": [
+  "open_redirect",
+  "ssrf"
+ ],
+ "id": [
+  "xss",
+  "sqli",
+  "ssti"
+ ],
+ "image_url": [
+  "open_redirect"
+ ],
+ "img": [
+  "ssrf"
+ ],
+ "img_url": [
+  "open_redirect"
+ ],
+ "immagine": [
+  "xss"
+ ],
+ "inc": [
+  "lfi"
+ ],
+ "include": [
+  "lfi"
+ ],
+ "ip": [
+  "rce"
+ ],
+ "item": [
+  "xss"
+ ],
+ "jsonp": [
+  "xss"
+ ],
+ "jump": [
+  "rce"
+ ],
+ "key": [
+  "xss"
+ ],
+ "keyword": [
+  "xss",
+  "sqli"
+ ],
+ "keywords": [
+  "xss"
+ ],
+ "l": [
+  "xss"
+ ],
+ "lang": [
+  "xss"
+ ],
+ "layout": [
+  "lfi"
+ ],
+ "list_type": [
+  "xss"
+ ],
+ "load": [
+  "rce",
+  "ssrf"
+ ],
+ "load_file": [
+  "open_redirect"
+ ],
+ "load_url": [
+  "open_redirect"
+ ],
+ "locate": [
+  "lfi"
+ ],
+ "log": [
+  "rce"
+ ],
+ "login_url": [
+  "open_redirect"
+ ],
+ "logout": [
+  "open_redirect"
+ ],
+ "make": [
+  "ssrf"
+ ],
+ "mod": [
+  "lfi"
+ ],
+ "modify": [
+  "ssrf"
+ ],
+ "module": [
+  "rce"
+ ],
+ "month": [
+  "xss"
+ ],
+ "name": [
+  "lfi",
+  "xss",
+  "sqli",
+  "ssti"
+ ],
+ "navigation": [
+  "open_redirect",
+  "ssrf"
+ ],
+ "next": [
+  "open_redirect",
+  "ssrf"
+ ],
+ "next_page": [
+  "open_redirect"
+ ],
+ "number": [
+  "sqli"
+ ],
+ "open": [
+  "ssrf"
+ ],
+ "option": [
+  "rce"
+ ],
+ "order": [
+  "sqli"
+ ],
+ "out": [
+  "open_redirect",
+  "ssrf"
+ ],
+ "p": [
+  "xss"
+ ],
+ "page": [
+  "lfi",
+  "xss",
+  "ssrf"
+ ],
+ "page_id": [
+  "xss"
+ ],
+ "page_url": [
+  "open_redirect"
+ ],
+ "params": [
+  "sqli"
+ ],
+ "password": [
+  "xss"
+ ],
+ "path": [
+  "lfi",
+  "open_redirect",
+  "ssrf"
+ ],
+ "payload": [
+  "rce"
+ ],
+ "pdf": [
+  "lfi"
+ ],
+ "pg": [
+  "lfi",
+  "ssrf"
+ ],
+ "php_path": [
+  "lfi",
+  "ssrf"
+ ],
+ "ping": [
+  "rce"
+ ],
+ "port": [
+  "open_redirect",
+  "ssrf"
+ ],
+ "prefix": [
+  "lfi"
+ ],
+ "preview": [
+  "ssti"
+ ],
+ "print": [
+  "rce"
+ ],
+ "process": [
+  "rce",
+  "sqli"
+ ],
+ "q": [
+  "xss"
+ ],
+ "query": [
+  "rce",
+  "xss",
+  "sqli"
+ ],
+ "read": [
+  "rce"
+ ],
+ "redir": [
+  "open_redirect"
+ ],
+ "redirect": [
+  "open_redirect",
+  "ssrf",
+  "ssti"
+ ],
+ "redirect_to": [
+  "open_redirect"
+ ],
+ "redirect_uri": [
+  "open_redirect"
+ ],
+ "redirect_url": [
+  "open_redirect"
+ ],
+ "reference": [
+  "open_redirect",
+  "ssrf"
+ ],
+ "reg": [
+  "rce"
+ ],
+ "rename": [
+  "ssrf"
+ ],
+ "report": [
+  "sqli"
+ ],
+ "req": [
+  "rce"
+ ],
+ "reset": [
+  "ssrf"
+ ],
+ "results": [
+  "sqli"
+ ],
+ "return": [
+  "open_redirect",
+  "ssrf"
+ ],
+ "returnTo": [
+  "open_redirect"
+ ],
+ "return_path": [
+  "open_redirect"
+ ],
+ "return_to": [
+  "open_redirect"
+ ],
+ "return_url": [
+  "open_redirect"
+ ],
+ "role": [
+  "sqli"
+ ],
+ "root": [
+  "lfi",
+  "ssrf"
+ ],
+ "row": [
+  "sqli"
+ ],
+ "rt": [
+  "open_redirect"
+ ],
+ "run": [
+  "rce"
+ ],
+ "rurl": [
+  "open_redirect"
+ ],
+ "s": [
+  "xss"
+ ],
+ "search": [
+  "xss",
+  "sqli"
+ ],
+ "sel": [
+  "sqli"
+ ],
+ "select": [
+  "sqli"
+ ],
+ "shell": [
+  "ssrf"
+ ],
+ "show": [
+  "lfi",
+  "open_redirect",
+  "ssrf"
+ ],
+ "site": [
+  "lfi",
+  "open_redirect",
+  "ssrf"
+ ],
+ "sleep": [
+  "sqli"
+ ],
+ "sort": [
+  "sqli"
+ ],
+ "step": [
+  "rce"
+ ],
+ "string": [
+  "sqli"
+ ],
+ "style": [
+  "lfi",
+  "ssrf"
+ ],
+ "table": [
+  "sqli"
+ ],
+ "target": [
+  "open_redirect"
+ ],
+ "template": [
+  "lfi",
+  "ssti"
+ ],
+ "terms": [
+  "xss"
+ ],
+ "test": [
+  "ssrf"
+ ],
+ "to": [
+  "open_redirect",
+  "ssrf"
+ ],
+ "toggle": [
+  "ssrf"
+ ],
+ "token": [
+  "xss"
+ ],
+ "type": [
+  "lfi",
+  "xss"
+ ],
+ "unsubscribe_token": [
+  "xss"
+ ],
+ "update": [
+  "sqli"
+ ],
+ "upload": [
+  "rce"
+ ],
+ "uri": [
+  "open_redirect",
+  "ssrf"
+ ],
+ "url": [
+  "open_redirect",
+  "xss",
+  "ssrf"
+ ],
+ "user": [
+  "sqli"
+ ],
+ "username": [
+  "xss"
+ ],
+ "val": [
+  "open_redirect",
+  "ssrf"
+ ],
+ "validate": [
+  "open_redirect",
+  "ssrf"
+ ],
+ "view": [
+  "lfi",
+  "open_redirect",
+  "xss",
+  "sqli",
+  "ssrf",
+  "ssti"
+ ],
+ "where": [
+  "sqli"
+ ],
+ "window": [
+  "open_redirect",
+  "ssrf"
+ ],
+ "year": [
+  "xss"
+ ]
+}
