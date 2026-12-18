@@ -152,3 +152,22 @@ while one URL is in flight.
 
 ---
 
+## References
+- [s0md3v/Parth](https://github.com/s0md3v/Parth) 
+- [s0md3v/Arjun](https://github.com/s0md3v/Arjun) 
+- [kurobeats/fimap](https://github.com/kurobeats/fimap)
+- [HackTricks — File Inclusion and Path Traversal](https://hacktricks.wiki/en/pentesting-web/file-inclusion/index.html)
+- [PayloadsAllTheThings — File Inclusion](https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/File%20Inclusion) and [Intruders lists](https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/File%20Inclusion/Intruders)
+- [loknop](https://gist.github.com/loknop/b27422d355ea1fd0d90d6dbc1e278d4d)
+- [synacktiv/php_filter_chain_generator](https://github.com/synacktiv/php_filter_chain_generator)
+- [Synacktiv ](https://www.synacktiv.com/publications/php-filter-chains-file-read-from-error-based-oracle) and [exploit](https://github.com/synacktiv/php_filter_chains_oracle_exploit)
+- [Lexfo/Ambionics — iconv, set the charset to RCE (CVE-2024-2961)](https://blog.lexfo.fr/iconv-cve-2024-2961-p1.html)
+- [matan-h](https://matan-h.com/one-lfi-bypass-to-rule-them-all-using-base64/)
+- [HackTricks — LFI2RCE via php filters](https://hacktricks.wiki/en/pentesting-web/file-inclusion/lfi2rce-via-php-filters.html) and [phar deserialization](https://hacktricks.wiki/en/pentesting-web/file-inclusion/phar-deserialization.html)
+- [pearcmd.php gadget](https://labs.watchtowr.com/form-tools-we-need-to-talk-about-php/)
+- [Orange Tsai — Apache Confusion Attacks](https://blog.orange.tw/posts/2024-08-confusion-attacks-en/)
+- [Horizon3.ai ](https://horizon3.ai/attack-research/attack-blogs/from-support-ticket-to-zero-day/) 
+- [RCE Security](https://www.rcesecurity.com/2025/09/when-audits-fail-four-critical-pre-auth-vulnerabilities-in-trufusion-enterprise/) 
+- [sicuranext — VTENEXT 25.02](https://blog.sicuranext.com/vtenext-25-02-a-three-way-path-to-rce/)
+- [wfuzz](https://github.com/xmendez/wfuzz/blob/master/wordlist/vulns/dirTraversal-nix.txt) · [SecLists Fuzzing/LFI](https://github.com/danielmiessler/SecLists/tree/master/Fuzzing/LFI)
+
